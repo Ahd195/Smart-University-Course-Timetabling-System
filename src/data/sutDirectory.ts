@@ -477,7 +477,7 @@ export function buildSutInitialSchedule(
     { course: 'CET111', room: 'A/A006', type: 'LAB', group: 'CET-L1-S1', day: 0, start: 10.0, duration: 1.5, instructor: 'Eng. Mariam Tarek', published: true },
     { course: 'CET212', room: 'A/A209', type: 'LEC', group: 'CET-L2-G1', day: 0, start: 10.0, duration: 1.5, instructor: 'Prof. Salma El-Sayed', locked: true, published: true },
     { course: 'CET212', room: 'A/A128', type: 'LAB', group: 'CET-L2-S1', day: 0, start: 11.5, duration: 1.5, instructor: 'Eng. Mariam Tarek', published: true },
-    { course: 'GEN111', room: 'A/A114', type: 'LEC', group: 'GEN-L1-All', day: 0, start: 11.5, duration: 1.5, instructor: 'Dr. Nadia Fouad', locked: true, published: true },
+    { course: 'GEN111', room: 'A/A113', type: 'LEC', group: 'GEN-L1-All', day: 0, start: 11.5, duration: 1.5, instructor: 'Dr. Nadia Fouad', locked: true, published: true },
     { course: 'EET111', room: 'A/A210', type: 'LEC', group: 'EET-L1-G1', day: 0, start: 13.5, duration: 1.5, instructor: 'Dr. Karim Nabil', published: true },
     { course: 'EET111', room: 'A/A105', type: 'LAB', group: 'EET-L1-S1', day: 0, start: 15.0, duration: 1.5, instructor: 'Eng. Youssef Adel', published: true },
     { course: 'EPT111', room: 'A/A031', type: 'LAB', group: 'EPT-L1-S1', day: 0, start: 8.5, duration: 1.5, instructor: 'Dr. Hossam Mansour', published: true },
