@@ -25,6 +25,7 @@ import {
   X,
 } from 'lucide-react'
 import { api } from '../api'
+import { STUDY_PLAN, checkStudyPlan } from '../studyPlan'
 import type {
   CourseItem,
   InstructorItem,
@@ -309,6 +310,22 @@ export function TimetablePage({
           </div>
         </section>
       )}
+
+      <section className="panel no-print" dir="rtl" style={{ padding: 16, marginBottom: 12 }}>
+        <strong>فحص الخطة الدراسية: </strong>
+        {Object.keys(STUDY_PLAN).length === 0 ? (
+          <span>لسه مفيش بيانات في src/studyPlan.ts</span>
+        ) : (
+          (() => {
+            const issues = checkStudyPlan(courses, ttData?.items || [])
+            return issues.length === 0 ? (
+              <span>مفيش مشاكل في المواد المسجلة بالخطة</span>
+            ) : (
+              <ul>{issues.map(x => <li key={x}>{x}</li>)}</ul>
+            )
+          })()
+        )}
+      </section>
 
       <section className="timetable-toolbar no-print">
         <div className="date-nav">
